@@ -88,7 +88,7 @@ export default function Home() {
         <header className="text-center mb-6">
           <div className="flex items-center justify-center gap-2 mb-2">
             <Heart className="w-8 h-8 text-pink-500 animate-pulse" />
-            <h1 className="text-3xl font-bold bg-gradient-to-r from-pink-500 to-purple-500 bg-clip-text text-transparent">
+            <h1 className="text-3xl font-bold text-yellow-500">
               哄哄模拟器
             </h1>
             <Sparkles className="w-6 h-6 text-purple-500" />
